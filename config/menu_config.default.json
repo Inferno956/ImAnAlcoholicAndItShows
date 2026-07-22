@@ -1,0 +1,1818 @@
+{
+  "categories": [
+    "Fruity & Refreshing",
+    "Citrus Forward",
+    "Spirit Forward",
+    "Dessert & Indulgent",
+    "Wild & Adventurous",
+    "Creamy & New",
+    "Custom Creations 🌟"
+  ],
+  "spirits": [
+    "Amaretto Disaronno",
+    "Bacardi White Rum",
+    "Berry Gin (homemade)",
+    "Blue Curaçao",
+    "Captain Cook's Spiced Rum",
+    "Carlova Caramel Vodka",
+    "Chocolate Tequila",
+    "Cointreau",
+    "Creamy Raspberry Liqueur",
+    "Gordon's London Dry Gin",
+    "Grant's Whisky",
+    "Gummy Bear Rum (homemade)",
+    "Haig Whisky",
+    "Homemade Blend",
+    "Johnnie Walker Red",
+    "Jägermeister",
+    "Kiwi Liqueur",
+    "Limoncello",
+    "Malibu",
+    "Martini Extra Dry",
+    "Mastic Liqueur",
+    "Meloncello",
+    "Ouzo",
+    "Peanut Liqueur",
+    "Salted Caramel Baileys",
+    "Serkova Vodka",
+    "Strawberry Tequila Liqueur",
+    "Tsipouro",
+    "Viscerano Hibiscus Tequila",
+    "Wild Barrow Irish Gin"
+  ],
+  "mixers": [
+    "Apple + Orange + Peach Juice",
+    "Apple Juice",
+    "Apple Orange Carrot Juice",
+    "Banana Juice",
+    "Cherry Juice",
+    "Cherry Soda",
+    "Coca-Cola",
+    "Grapefruit Juice",
+    "Green Apple Juice",
+    "Hell Apple",
+    "Hell Original",
+    "Lemon Soda",
+    "Monster Regular",
+    "Monster White",
+    "Normal Soda",
+    "Orange Juice",
+    "Orange Soda",
+    "Peach Juice",
+    "Pineapple Juice",
+    "Pomegranate Ginger Lime Mocktail",
+    "Red Bull",
+    "Sprite",
+    "Strawberry Juice"
+  ],
+  "extras": [
+    "Caramel Syrup",
+    "Cherry Syrup",
+    "Chocolate Syrup",
+    "Cinnamon",
+    "Egg White",
+    "Fresh Melon",
+    "Fresh Strawberries",
+    "Haig or Grant's Whisky",
+    "Honey",
+    "Lemon",
+    "Milk",
+    "Orange",
+    "Pickle Juice",
+    "Red Bull or Hell",
+    "Salt",
+    "Serkova Vodka or Tequila",
+    "Soy Sauce",
+    "Sugar",
+    "Tabasco",
+    "Tequila (any)",
+    "Tomato Juice",
+    "Whisky (any)"
+  ],
+  "drinks": {
+    "Kiwi Smash": {
+      "category": "Fruity & Refreshing",
+      "desc": "Tart, tropical and fizzy. Kiwi liqueur and Sprite make an unexpectedly refreshing pair — sharp, light and dangerously easy to drink.",
+      "ingredients": [
+        [
+          "Kiwi Liqueur",
+          "40ml"
+        ],
+        [
+          "Sprite",
+          "top up"
+        ],
+        [
+          "Lemon",
+          "squeeze"
+        ]
+      ],
+      "steps": [
+        "Fill glass with ice.",
+        "Pour kiwi liqueur over ice.",
+        "Top with Sprite.",
+        "Finish with a squeeze of lemon. Do not stir — let it mix naturally."
+      ],
+      "is_shot": false
+    },
+    "Pineapple Berry Gin Cup": {
+      "category": "Fruity & Refreshing",
+      "desc": "Tropical and aromatic with a homemade twist. Berry gin shaken with pineapple juice, crowned with a float of Blue Curaçao for a stunning blue-green finish.",
+      "ingredients": [
+        [
+          "Berry Gin (homemade)",
+          "60ml"
+        ],
+        [
+          "Pineapple Juice",
+          "100ml"
+        ],
+        [
+          "Blue Curaçao",
+          "20ml — float on top"
+        ]
+      ],
+      "steps": [
+        "Add Berry Gin and Pineapple Juice to shaker with ice.",
+        "Shake hard for 12–15 seconds.",
+        "Strain into a glass over fresh ice.",
+        "Slowly pour Blue Curaçao over the back of a spoon to float it on top.",
+        "Do not stir — let the colour bleed naturally as you drink."
+      ],
+      "is_shot": false
+    },
+    "Tropical Rum Punch": {
+      "category": "Fruity & Refreshing",
+      "desc": "Classic party fuel. White rum and pineapple juice form the backbone, strawberry juice adds depth, and a cherry syrup base gives it that iconic layered sunset look.",
+      "ingredients": [
+        [
+          "Bacardi White Rum",
+          "50ml"
+        ],
+        [
+          "Pineapple Juice",
+          "80ml"
+        ],
+        [
+          "Strawberry Juice",
+          "40ml"
+        ],
+        [
+          "Cherry Syrup",
+          "15ml — at the bottom"
+        ]
+      ],
+      "steps": [
+        "Pour cherry syrup into the bottom of a tall glass filled with ice.",
+        "Add Bacardi and pineapple juice to shaker with ice, shake briefly.",
+        "Pour carefully over the back of a spoon to preserve the layers.",
+        "Top with strawberry juice.",
+        "Garnish with a cherry or pineapple slice."
+      ],
+      "is_shot": false
+    },
+    "Meloncello Tropical": {
+      "category": "Fruity & Refreshing",
+      "desc": "Creamy, lush and unmistakably summer. Meloncello's rich melon sweetness paired with Malibu and pineapple juice — like a tropical smoothie that sneaks up on you.",
+      "ingredients": [
+        [
+          "Meloncello",
+          "40ml"
+        ],
+        [
+          "Malibu",
+          "30ml"
+        ],
+        [
+          "Pineapple Juice",
+          "100ml"
+        ]
+      ],
+      "steps": [
+        "Add all ingredients to shaker with ice.",
+        "Shake gently — don't overwork the creamy meloncello.",
+        "Strain into a tall glass over ice.",
+        "Garnish with a melon slice if available."
+      ],
+      "is_shot": false,
+      "note": "Avoid fizzy mixers with Meloncello — juice only keeps the creamy texture intact."
+    },
+    "Berry Gin Smash": {
+      "category": "Fruity & Refreshing",
+      "desc": "Your homemade Berry Gin front and centre. Muddled fresh strawberries, strawberry juice and lemon soda make this one of the most complex-tasting drinks on the menu for how simple it is to make.",
+      "ingredients": [
+        [
+          "Berry Gin (homemade)",
+          "60ml"
+        ],
+        [
+          "Strawberry Juice",
+          "40ml"
+        ],
+        [
+          "Lemon Soda",
+          "top up"
+        ],
+        [
+          "Fresh Strawberries",
+          "2–3, muddled"
+        ]
+      ],
+      "steps": [
+        "Muddle strawberries in the bottom of a shaker.",
+        "Add Berry Gin and Strawberry Juice with ice.",
+        "Shake well for 12 seconds.",
+        "Double strain into a glass over ice.",
+        "Top with lemon soda. Do not stir."
+      ],
+      "is_shot": false
+    },
+    "Pineapple Tequila Sour": {
+      "category": "Fruity & Refreshing",
+      "desc": "Silky, tangy and tropical. Whichever tequila you choose gets shaken with pineapple juice and egg white for a stunning foam top — a proper cocktail bar experience at home.",
+      "ingredients": [
+        [
+          "Tequila (any)",
+          "50ml"
+        ],
+        [
+          "Pineapple Juice",
+          "60ml"
+        ],
+        [
+          "Lemon",
+          "½ squeezed"
+        ],
+        [
+          "Egg White",
+          "1"
+        ]
+      ],
+      "steps": [
+        "Add all ingredients to shaker WITHOUT ice first.",
+        "Dry shake hard for 15 seconds to emulsify the egg white.",
+        "Add ice and shake again for another 12 seconds.",
+        "Double strain into a chilled glass.",
+        "The foam will settle on top naturally. Dust with cinnamon if desired."
+      ],
+      "is_shot": false
+    },
+    "Hibiscus Sunset": {
+      "category": "Fruity & Refreshing",
+      "desc": "Visually stunning and wildly floral. Hibiscus tequila floats on orange juice with cherry syrup sinking to the bottom — pink, orange and red in one breathtaking gradient.",
+      "ingredients": [
+        [
+          "Viscerano Hibiscus Tequila",
+          "50ml"
+        ],
+        [
+          "Orange Juice",
+          "100ml"
+        ],
+        [
+          "Cherry Syrup",
+          "15ml"
+        ]
+      ],
+      "steps": [
+        "Pour cherry syrup into a tall glass first.",
+        "Add ice carefully without disturbing the syrup.",
+        "Pour orange juice gently over the ice.",
+        "Slowly pour the hibiscus tequila over the back of a spoon so it floats on top.",
+        "Do not stir — serve immediately and let guests watch it blend as they drink."
+      ],
+      "is_shot": false
+    },
+    "Cointreau Spritz": {
+      "category": "Citrus Forward",
+      "desc": "Elegant and effortless. Cointreau's dry orange character lifted by lemon soda — sophisticated enough for guests, simple enough to make 20 of.",
+      "ingredients": [
+        [
+          "Cointreau",
+          "40ml"
+        ],
+        [
+          "Lemon Soda",
+          "top up"
+        ],
+        [
+          "Orange",
+          "twist"
+        ]
+      ],
+      "steps": [
+        "Pour Cointreau over ice in a wine glass or tall glass.",
+        "Top with lemon soda.",
+        "Express an orange twist over the top and drop it in."
+      ],
+      "is_shot": false
+    },
+    "Blue Lagoon": {
+      "category": "Citrus Forward",
+      "desc": "A classic for a reason. Electric blue, citrus-bright and impossibly good-looking. Vodka and Blue Curaçao topped with lemon soda — it's as fun to look at as it is to drink.",
+      "ingredients": [
+        [
+          "Serkova Vodka",
+          "40ml"
+        ],
+        [
+          "Blue Curaçao",
+          "20ml"
+        ],
+        [
+          "Lemon Soda",
+          "top up"
+        ]
+      ],
+      "steps": [
+        "Add vodka and Blue Curaçao to a shaker with ice.",
+        "Shake briefly — just to chill and combine.",
+        "Pour into a tall glass over fresh ice.",
+        "Top with lemon soda. Garnish with a lemon slice."
+      ],
+      "is_shot": false
+    },
+    "Limoncello Fizz": {
+      "category": "Citrus Forward",
+      "desc": "Italy in a glass. Limoncello and Sprite with a fresh lemon squeeze — bright, zesty, and the kind of drink that disappears faster than you poured it.",
+      "ingredients": [
+        [
+          "Limoncello",
+          "40ml"
+        ],
+        [
+          "Sprite",
+          "top up"
+        ],
+        [
+          "Lemon",
+          "squeeze + twist"
+        ]
+      ],
+      "steps": [
+        "Pour Limoncello into a tall glass over ice.",
+        "Top with Sprite.",
+        "Squeeze lemon in and drop a twist on top."
+      ],
+      "is_shot": false
+    },
+    "Blue Margarita": {
+      "category": "Citrus Forward",
+      "desc": "The classic Margarita, remixed with Blue Curaçao for an electric blue colour and a deeper orange-citrus flavour. Salt rim is non-negotiable.",
+      "ingredients": [
+        [
+          "Serkova Vodka or Tequila",
+          "50ml"
+        ],
+        [
+          "Blue Curaçao",
+          "25ml"
+        ],
+        [
+          "Cointreau",
+          "15ml"
+        ],
+        [
+          "Lemon",
+          "½ squeezed"
+        ],
+        [
+          "Salt",
+          "rim"
+        ]
+      ],
+      "steps": [
+        "Run a lemon wedge around the rim of your glass and dip in salt.",
+        "Add all liquid ingredients to shaker with ice.",
+        "Shake hard for 12 seconds.",
+        "Strain into the salt-rimmed glass over ice.",
+        "Garnish with a lemon wheel."
+      ],
+      "is_shot": false
+    },
+    "Caramel Citrus Sour": {
+      "category": "Citrus Forward",
+      "desc": "Sweet, sour and rich all at once. Caramel vodka and Cointreau with lemon soda and a caramel drizzle — indulgent but balanced.",
+      "ingredients": [
+        [
+          "Carlova Caramel Vodka",
+          "50ml"
+        ],
+        [
+          "Cointreau",
+          "20ml"
+        ],
+        [
+          "Lemon Soda",
+          "top up"
+        ],
+        [
+          "Caramel Syrup",
+          "drizzle"
+        ]
+      ],
+      "steps": [
+        "Shake vodka and Cointreau with ice.",
+        "Strain into a glass over fresh ice.",
+        "Top with lemon soda.",
+        "Drizzle caramel syrup on top and let it sink slowly."
+      ],
+      "is_shot": false
+    },
+    "Whisky Cherry": {
+      "category": "Spirit Forward",
+      "desc": "No fuss, all flavour. Your choice of whisky over ice, lengthened with cherry soda and deepened by cherry syrup. A proper drink for whisky lovers who want a little sweetness.",
+      "ingredients": [
+        [
+          "Whisky (any)",
+          "50ml"
+        ],
+        [
+          "Cherry Soda",
+          "top up"
+        ],
+        [
+          "Cherry Syrup",
+          "10ml"
+        ]
+      ],
+      "steps": [
+        "Pour whisky into a glass over ice.",
+        "Add cherry syrup.",
+        "Top with cherry soda and give one gentle stir.",
+        "Garnish with a cherry if available."
+      ],
+      "is_shot": false
+    },
+    "Caramel Whisky Sour": {
+      "category": "Spirit Forward",
+      "desc": "A proper cocktail bar classic with a twist. Whisky and caramel syrup shaken with egg white for a silky, cloud-like foam — sophisticated, warm and deeply satisfying.",
+      "ingredients": [
+        [
+          "Grant's Whisky",
+          "50ml"
+        ],
+        [
+          "Caramel Syrup",
+          "20ml"
+        ],
+        [
+          "Lemon",
+          "½ squeezed"
+        ],
+        [
+          "Egg White",
+          "1"
+        ]
+      ],
+      "steps": [
+        "Combine all ingredients in shaker WITHOUT ice.",
+        "Dry shake hard for 15 seconds.",
+        "Add ice and shake again for 12 seconds.",
+        "Double strain into a chilled coupe or rocks glass.",
+        "Dust the foam with a pinch of cinnamon."
+      ],
+      "is_shot": false
+    },
+    "Jäger Bomb": {
+      "category": "Spirit Forward",
+      "desc": "The legend needs no introduction. Drop a shot of Jägermeister into Red Bull or Hell energy drink. Drink fast. Regret nothing.",
+      "ingredients": [
+        [
+          "Jägermeister",
+          "35ml shot"
+        ],
+        [
+          "Red Bull or Hell",
+          "1 can"
+        ]
+      ],
+      "steps": [
+        "Pour energy drink into a pint glass.",
+        "Drop the shot glass of Jägermeister straight in.",
+        "Drink immediately."
+      ],
+      "is_shot": true
+    },
+    "Captain's Spiced Coke": {
+      "category": "Spirit Forward",
+      "desc": "The ultimate easy win. Captain Cook's spiced rum has so much character that Coke and a squeeze of lemon is genuinely all it needs. The definitive rum and Coke.",
+      "ingredients": [
+        [
+          "Captain Cook's Spiced Rum",
+          "50ml"
+        ],
+        [
+          "Coca-Cola",
+          "top up"
+        ],
+        [
+          "Lemon",
+          "squeeze"
+        ]
+      ],
+      "steps": [
+        "Fill a tall glass with ice.",
+        "Pour rum over ice.",
+        "Top with Coke — pour slowly down the side to keep the bubbles.",
+        "Squeeze lemon in and drop the wedge in the glass."
+      ],
+      "is_shot": false
+    },
+    "Gummy Bear Float": {
+      "category": "Spirit Forward",
+      "desc": "Chaos in the best possible way. Your homemade Gummy Bear Rum meets pineapple juice and cherry soda for something that tastes like a candy shop and hits like a cocktail.",
+      "ingredients": [
+        [
+          "Gummy Bear Rum (homemade)",
+          "60ml"
+        ],
+        [
+          "Pineapple Juice",
+          "80ml"
+        ],
+        [
+          "Cherry Soda",
+          "top up"
+        ]
+      ],
+      "steps": [
+        "Shake Gummy Bear Rum and pineapple juice with ice.",
+        "Strain into a tall glass over ice.",
+        "Top carefully with cherry soda — pour slowly.",
+        "Garnish with actual gummy bears on the rim if you have them."
+      ],
+      "is_shot": false
+    },
+    "Mastic Sour": {
+      "category": "Spirit Forward",
+      "desc": "Uniquely Greek and genuinely impressive. Mastic liqueur's resinous, piney character gets lifted by lemon soda and softened by egg white foam. No one at the party will have tasted anything like it.",
+      "ingredients": [
+        [
+          "Mastic Liqueur",
+          "50ml"
+        ],
+        [
+          "Lemon Soda",
+          "40ml"
+        ],
+        [
+          "Egg White",
+          "1"
+        ],
+        [
+          "Lemon",
+          "squeeze"
+        ]
+      ],
+      "steps": [
+        "Combine mastic, lemon juice and egg white in shaker WITHOUT ice.",
+        "Dry shake hard for 15 seconds.",
+        "Add ice and shake again.",
+        "Strain into a chilled glass.",
+        "Top gently with a splash of lemon soda. Garnish with a lemon twist."
+      ],
+      "is_shot": false
+    },
+    "Tsipouro Lemonade": {
+      "category": "Spirit Forward",
+      "desc": "The Greek classic. Tsipouro is deceptively smooth until it isn't — lemon soda softens it into something that goes down far too easily for how strong it actually is.",
+      "ingredients": [
+        [
+          "Tsipouro",
+          "50ml"
+        ],
+        [
+          "Lemon Soda",
+          "top up"
+        ],
+        [
+          "Lemon",
+          "squeeze"
+        ]
+      ],
+      "steps": [
+        "Pour Tsipouro over ice.",
+        "Top with lemon soda.",
+        "Squeeze in some lemon and stir once."
+      ],
+      "is_shot": false
+    },
+    "Ouzo Sunset": {
+      "category": "Spirit Forward",
+      "desc": "An unexpected but inspired pairing. Ouzo's anise aromatics and fresh orange juice create something floral, citrusy and surprisingly balanced. Serve it cold and watch people be pleasantly surprised.",
+      "ingredients": [
+        [
+          "Ouzo",
+          "40ml"
+        ],
+        [
+          "Orange Juice",
+          "100ml"
+        ]
+      ],
+      "steps": [
+        "Pour ouzo into a glass over ice.",
+        "Add orange juice and stir gently.",
+        "Garnish with an orange slice.",
+        "Do not shake — the oils from ouzo can turn cloudy but that's normal."
+      ],
+      "is_shot": false
+    },
+    "Chocolate Tequila Shake": {
+      "category": "Dessert & Indulgent",
+      "desc": "Liquid dessert, no apologies. Chocolate tequila, milk and caramel syrup shaken cold — it tastes like a grown-up chocolate milkshake that will absolutely floor you after two.",
+      "ingredients": [
+        [
+          "Chocolate Tequila",
+          "50ml"
+        ],
+        [
+          "Milk",
+          "80ml"
+        ],
+        [
+          "Caramel Syrup",
+          "20ml"
+        ]
+      ],
+      "steps": [
+        "Add all ingredients to a shaker with ice.",
+        "Shake well for 15 seconds.",
+        "Strain into a short glass over ice or straight up.",
+        "Drizzle extra caramel on top."
+      ],
+      "is_shot": false
+    },
+    "Amaretto Strawberry Dream": {
+      "category": "Dessert & Indulgent",
+      "desc": "Two of the most indulgent things in your bar over ice. Amaretto's warm almond depth and strawberry tequila's creamy sweetness are a match made in dessert heaven. No mixer needed.",
+      "ingredients": [
+        [
+          "Amaretto Disaronno",
+          "40ml"
+        ],
+        [
+          "Strawberry Tequila Liqueur",
+          "40ml"
+        ]
+      ],
+      "steps": [
+        "Pour both over a large ice cube in a rocks glass.",
+        "Stir gently 3–4 times.",
+        "Serve immediately. No garnish needed — this one speaks for itself."
+      ],
+      "is_shot": false
+    },
+    "Peanut Colada": {
+      "category": "Dessert & Indulgent",
+      "desc": "A Piña Colada's weird, wonderful cousin. Peanut liqueur and Bacardi shaken with pineapple juice — nutty, tropical and utterly unlike anything else on this menu.",
+      "ingredients": [
+        [
+          "Peanut Liqueur",
+          "40ml"
+        ],
+        [
+          "Bacardi White Rum",
+          "40ml"
+        ],
+        [
+          "Pineapple Juice",
+          "80ml"
+        ]
+      ],
+      "steps": [
+        "Add all to shaker with ice.",
+        "Shake hard for 15 seconds.",
+        "Strain into a tall glass over ice.",
+        "Garnish with a pineapple slice."
+      ],
+      "is_shot": false
+    },
+    "Berry Gin Chocolate Swirl": {
+      "category": "Dessert & Indulgent",
+      "desc": "Indulgent but not heavy. Your homemade berry gin shaken with chocolate syrup, topped with cherry soda — the dark fruit and chocolate notes play off each other beautifully.",
+      "ingredients": [
+        [
+          "Berry Gin (homemade)",
+          "60ml"
+        ],
+        [
+          "Chocolate Syrup",
+          "20ml"
+        ],
+        [
+          "Cherry Soda",
+          "top up"
+        ]
+      ],
+      "steps": [
+        "Shake Berry Gin and chocolate syrup with ice.",
+        "Strain into a glass over ice.",
+        "Top slowly with cherry soda.",
+        "Drizzle a little extra chocolate on top for presentation."
+      ],
+      "is_shot": false
+    },
+    "Caramel Rum Milk Punch": {
+      "category": "Dessert & Indulgent",
+      "desc": "Rich, warming and dangerously smooth. Spiced rum, milk and caramel syrup with a dusting of cinnamon — it works cold in summer or warm when the night gets cooler.",
+      "ingredients": [
+        [
+          "Captain Cook's Spiced Rum",
+          "50ml"
+        ],
+        [
+          "Milk",
+          "100ml"
+        ],
+        [
+          "Caramel Syrup",
+          "20ml"
+        ],
+        [
+          "Cinnamon",
+          "pinch"
+        ]
+      ],
+      "steps": [
+        "Shake rum, milk and caramel syrup with ice.",
+        "Strain into a glass over ice (or warm gently without ice for a hot version).",
+        "Dust cinnamon over the top."
+      ],
+      "is_shot": false
+    },
+    "Dirty Martini": {
+      "category": "Wild & Adventurous",
+      "desc": "A genuine cocktail bar classic. Vodka and dry vermouth with pickle brine for that signature savoury, briny edge — elegant, cold and completely serious.",
+      "ingredients": [
+        [
+          "Serkova Vodka",
+          "60ml"
+        ],
+        [
+          "Martini Extra Dry",
+          "15ml"
+        ],
+        [
+          "Pickle Juice",
+          "15ml"
+        ],
+        [
+          "Lemon",
+          "twist"
+        ]
+      ],
+      "steps": [
+        "Chill your glass with ice water while you prepare the cocktail.",
+        "Combine vodka, vermouth and pickle juice in a mixing glass with ice.",
+        "Stir for 30 seconds — do NOT shake a Martini.",
+        "Discard the ice water from your glass.",
+        "Strain the cocktail in.",
+        "Express a lemon twist over the glass, run it around the rim and drop it in."
+      ],
+      "is_shot": false
+    },
+    "Spicy Margarita": {
+      "category": "Wild & Adventurous",
+      "desc": "Heat meets citrus meets tequila. A Tabasco dash transforms a classic Margarita into something with real personality — the spice builds slowly as you drink it. Salt rim essential.",
+      "ingredients": [
+        [
+          "Tequila (any)",
+          "50ml"
+        ],
+        [
+          "Cointreau",
+          "20ml"
+        ],
+        [
+          "Lemon",
+          "½ squeezed"
+        ],
+        [
+          "Tabasco",
+          "3–4 dashes"
+        ],
+        [
+          "Salt",
+          "rim"
+        ]
+      ],
+      "steps": [
+        "Salt rim your glass first.",
+        "Shake all ingredients with ice.",
+        "Taste before straining — add more Tabasco if you're brave.",
+        "Strain into the salted glass over ice.",
+        "Garnish with a lemon wheel and a small Tabasco bottle on the side for effect."
+      ],
+      "is_shot": false
+    },
+    "Bloody Soy Mary": {
+      "category": "Wild & Adventurous",
+      "desc": "The cocktail that shouldn't work — but does. A Bloody Mary riff with a drop of soy sauce adding an unexpected umami depth. Tabasco, salt and lemon keep it in line. Brave guests only.",
+      "ingredients": [
+        [
+          "Serkova Vodka",
+          "50ml"
+        ],
+        [
+          "Tomato Juice",
+          "100ml"
+        ],
+        [
+          "Tabasco",
+          "2 dashes"
+        ],
+        [
+          "Soy Sauce",
+          "3–4 drops only"
+        ],
+        [
+          "Salt",
+          "pinch"
+        ],
+        [
+          "Lemon",
+          "squeeze"
+        ]
+      ],
+      "steps": [
+        "Add vodka to a tall glass over ice.",
+        "Add tomato juice.",
+        "Add Tabasco, salt and lemon juice.",
+        "Add soy sauce — DROPS, not a pour. This is the line between genius and disaster.",
+        "Stir well and taste. Adjust salt or lemon as needed.",
+        "Garnish with a lemon wedge and celery if you have it."
+      ],
+      "is_shot": false,
+      "note": "The soy sauce should be almost undetectable — it adds depth, not flavour. If you can taste it, you used too much."
+    },
+    "Blue Lady": {
+      "category": "Wild & Adventurous",
+      "desc": "The showstopper. Gin, Blue Curaçao and Cointreau shaken with egg white into a silky, electric-blue cocktail with a perfect white foam crown. Looks like it came from a Michelin-star bar.",
+      "ingredients": [
+        [
+          "Gordon's London Dry Gin",
+          "50ml"
+        ],
+        [
+          "Blue Curaçao",
+          "25ml"
+        ],
+        [
+          "Cointreau",
+          "15ml"
+        ],
+        [
+          "Egg White",
+          "1"
+        ]
+      ],
+      "steps": [
+        "Combine all ingredients in shaker WITHOUT ice first.",
+        "Dry shake very hard for 15–20 seconds — the egg white needs to emulsify.",
+        "Add ice and shake again hard for another 12 seconds.",
+        "Double strain into a chilled coupe glass.",
+        "The foam will settle on top. Do not garnish — let the colour speak for itself."
+      ],
+      "is_shot": false,
+      "note": "Chill your coupe in the freezer for 10 minutes before serving. The contrast between the cold glass and the foam is part of the experience."
+    },
+    "Honey Mastic Sour": {
+      "category": "Wild & Adventurous",
+      "desc": "Velvety, unusual and deeply Greek. Mastic liqueur's piney resin and honey's floral sweetness shaken with egg white into something that has no right to be this good.",
+      "ingredients": [
+        [
+          "Mastic Liqueur",
+          "50ml"
+        ],
+        [
+          "Honey",
+          "15ml"
+        ],
+        [
+          "Lemon",
+          "½ squeezed"
+        ],
+        [
+          "Egg White",
+          "1"
+        ],
+        [
+          "Lemon Soda",
+          "splash"
+        ]
+      ],
+      "steps": [
+        "Dissolve honey in the lemon juice first — stir until combined.",
+        "Add mastic, honey-lemon mixture and egg white to shaker WITHOUT ice.",
+        "Dry shake hard for 15 seconds.",
+        "Add ice and shake again.",
+        "Double strain into a chilled glass.",
+        "Add a small splash of lemon soda on top to lift the foam."
+      ],
+      "is_shot": false
+    },
+    "Cinnamon Caramel Old Fashioned": {
+      "category": "Wild & Adventurous",
+      "desc": "The most sophisticated drink on the entire menu. Haig whisky stirred with caramel syrup and cinnamon, served over ice with an orange twist. Slow, complex and completely addictive.",
+      "ingredients": [
+        [
+          "Haig Whisky",
+          "60ml"
+        ],
+        [
+          "Caramel Syrup",
+          "15ml"
+        ],
+        [
+          "Cinnamon",
+          "pinch"
+        ],
+        [
+          "Orange",
+          "twist"
+        ]
+      ],
+      "steps": [
+        "Combine whisky, caramel syrup and cinnamon in a mixing glass.",
+        "Add a large ice cube and stir for 45 seconds — this is not a drink you rush.",
+        "Strain into a rocks glass over one large ice cube if possible.",
+        "Express an orange twist over the glass — hold it skin-side down over the drink and squeeze sharply to release the oils.",
+        "Run the twist around the rim and drop it in."
+      ],
+      "is_shot": false
+    },
+    "Raspberry Cloud": {
+      "category": "Creamy & New",
+      "desc": "Velvety, fruity and dangerously smooth. Creamy raspberry liqueur and vodka shaken with peach juice — it tastes like a dessert but goes down like a summer drink.",
+      "ingredients": [
+        [
+          "Creamy Raspberry Liqueur",
+          "40ml"
+        ],
+        [
+          "Serkova Vodka",
+          "30ml"
+        ],
+        [
+          "Peach Juice",
+          "80ml"
+        ]
+      ],
+      "steps": [
+        "Add all ingredients to shaker with ice.",
+        "Shake gently for 10 seconds — don't over-agitate the creamy liqueur.",
+        "Strain into a glass over ice.",
+        "Garnish with a fresh raspberry or strawberry if available."
+      ],
+      "is_shot": false,
+      "note": "Avoid fizzy mixers — the creamy texture will break. Juice only."
+    },
+    "Salted Caramel White Russian": {
+      "category": "Creamy & New",
+      "desc": "The White Russian just got a serious upgrade. Salted Caramel Baileys and vodka over ice with a splash of milk — rich, sweet, salty and completely irresistible.",
+      "ingredients": [
+        [
+          "Salted Caramel Baileys",
+          "50ml"
+        ],
+        [
+          "Serkova Vodka",
+          "40ml"
+        ],
+        [
+          "Milk",
+          "30ml splash"
+        ]
+      ],
+      "steps": [
+        "Fill a rocks glass with ice.",
+        "Pour vodka over ice first.",
+        "Gently pour Baileys over the back of a spoon so it layers on top.",
+        "Add the milk splash last.",
+        "Stir once very gently — or don't, and let guests watch it blend."
+      ],
+      "is_shot": false
+    },
+    "Caramel Baileys Whisky": {
+      "category": "Creamy & New",
+      "desc": "Warm, rich and deeply comforting. Salted Caramel Baileys meets whisky in a match that makes every other after-dinner drink feel ordinary.",
+      "ingredients": [
+        [
+          "Salted Caramel Baileys",
+          "40ml"
+        ],
+        [
+          "Haig or Grant's Whisky",
+          "40ml"
+        ]
+      ],
+      "steps": [
+        "Pour both over a large ice cube in a rocks glass.",
+        "Stir very gently 2–3 times.",
+        "Serve immediately — no garnish needed."
+      ],
+      "is_shot": false,
+      "note": "Don't shake or agitate too much — Baileys can curdle if mistreated. Gentle pours and slow stirs only."
+    },
+    "Raspberry Amaretto Sour": {
+      "category": "Creamy & New",
+      "desc": "Creamy raspberry and Amaretto is an inspired pairing — both are sweet and indulgent but the raspberry adds a tartness that keeps it from being too heavy. Egg white lifts the whole thing.",
+      "ingredients": [
+        [
+          "Creamy Raspberry Liqueur",
+          "40ml"
+        ],
+        [
+          "Amaretto Disaronno",
+          "30ml"
+        ],
+        [
+          "Lemon",
+          "½ squeezed"
+        ],
+        [
+          "Egg White",
+          "1"
+        ]
+      ],
+      "steps": [
+        "Combine all ingredients in shaker WITHOUT ice.",
+        "Dry shake hard for 15 seconds.",
+        "Add ice and shake again for 12 seconds.",
+        "Double strain into a chilled coupe.",
+        "The foam should be pale pink — stunning."
+      ],
+      "is_shot": false
+    },
+    "Gummy Bear Raspberry Fizz": {
+      "category": "Creamy & New",
+      "desc": "Your homemade Gummy Bear Rum meets creamy raspberry liqueur for something that tastes genuinely unreal. Topped with cherry juice for a deep red colour.",
+      "ingredients": [
+        [
+          "Gummy Bear Rum (homemade)",
+          "50ml"
+        ],
+        [
+          "Creamy Raspberry Liqueur",
+          "30ml"
+        ],
+        [
+          "Cherry Juice",
+          "top up"
+        ]
+      ],
+      "steps": [
+        "Shake Gummy Bear Rum and raspberry liqueur gently with ice.",
+        "Strain into a glass over ice.",
+        "Top with cherry juice — pour slowly.",
+        "Do not stir."
+      ],
+      "is_shot": false
+    },
+    "Baileys Chocolate Dream": {
+      "category": "Creamy & New",
+      "desc": "Pure dessert in a glass. Salted Caramel Baileys and chocolate syrup with milk — it's a boozy milkshake and nobody is complaining.",
+      "ingredients": [
+        [
+          "Salted Caramel Baileys",
+          "50ml"
+        ],
+        [
+          "Chocolate Syrup",
+          "20ml"
+        ],
+        [
+          "Milk",
+          "80ml"
+        ]
+      ],
+      "steps": [
+        "Add all to shaker with ice.",
+        "Shake well for 12 seconds.",
+        "Strain into a tall glass over ice.",
+        "Drizzle extra chocolate syrup down the inside of the glass before pouring for presentation."
+      ],
+      "is_shot": false
+    },
+    "Meloncello Amaretto Kiss": {
+      "category": "Creamy & New",
+      "desc": "Two creamy, sweet liqueurs that were made for each other. Meloncello's melon richness and Amaretto's almond warmth over ice — no mixer, no fuss, just two perfect things.",
+      "ingredients": [
+        [
+          "Meloncello",
+          "40ml"
+        ],
+        [
+          "Amaretto Disaronno",
+          "35ml"
+        ]
+      ],
+      "steps": [
+        "Pour both over a large ice cube in a rocks glass.",
+        "Stir gently 2–3 times.",
+        "Serve immediately."
+      ],
+      "is_shot": false,
+      "note": "This is a sipper, not a shooter. Take it slow."
+    },
+    "Summer Colada": {
+      "category": "Custom Creations 🌟",
+      "desc": "The signature. Fresh melon blended with Malibu, Bacardi, pineapple juice, Amaretto and Limoncello into a thick, tropical alcoholic smoothie that your friends ask for every single time.",
+      "ingredients": [
+        [
+          "Fresh Melon",
+          "¼ melon, chopped"
+        ],
+        [
+          "Malibu",
+          "50ml"
+        ],
+        [
+          "Bacardi White Rum",
+          "40ml"
+        ],
+        [
+          "Pineapple Juice",
+          "80ml"
+        ],
+        [
+          "Amaretto Disaronno",
+          "20ml"
+        ],
+        [
+          "Limoncello",
+          "15ml"
+        ]
+      ],
+      "steps": [
+        "Cut melon into chunks and add to blender.",
+        "Pour in all the liquid ingredients.",
+        "Add a cup of ice.",
+        "Blend until completely smooth — no chunks.",
+        "Pour into a large glass.",
+        "Garnish with a melon slice on the rim."
+      ],
+      "is_shot": false,
+      "signature": true,
+      "note": "Your personal recipe. No instructions needed — you know this one by heart."
+    },
+    "The Black Lagoon": {
+      "category": "Custom Creations 🌟",
+      "desc": "A visual masterpiece. Berry Gin and a splash of strawberry juice shaken with pineapple juice creates a near-black base — then Blue Curaçao floats on top like dark ocean water catching moonlight. Looks dangerous. Tastes incredible.",
+      "ingredients": [
+        [
+          "Berry Gin (homemade)",
+          "60ml"
+        ],
+        [
+          "Strawberry Juice",
+          "20ml"
+        ],
+        [
+          "Pineapple Juice",
+          "100ml + extra"
+        ],
+        [
+          "Blue Curaçao",
+          "25ml — float on top"
+        ]
+      ],
+      "steps": [
+        "Shake Berry Gin, Strawberry Juice and pineapple juice with ice.",
+        "Strain into a tall glass over ice.",
+        "Top up with extra pineapple juice.",
+        "Slowly float Blue Curaçao over the back of a spoon — it should sit on top, dark blue over near-black.",
+        "Do not stir. Ever."
+      ],
+      "is_shot": false,
+      "signature": true,
+      "note": "Your personal recipe. The key is not stirring after the Curaçao goes in — the visual is 70% of this drink."
+    }
+  },
+  "ingredients": {
+    "Amaretto Disaronno": {
+      "in_stock": true
+    },
+    "Apple + Orange + Peach Juice": {
+      "in_stock": true
+    },
+    "Apple Juice": {
+      "in_stock": true
+    },
+    "Apple Orange Carrot Juice": {
+      "in_stock": true
+    },
+    "Bacardi White Rum": {
+      "in_stock": true
+    },
+    "Banana Juice": {
+      "in_stock": true
+    },
+    "Berry Gin (homemade)": {
+      "in_stock": true
+    },
+    "Blue Curaçao": {
+      "in_stock": true
+    },
+    "Captain Cook's Spiced Rum": {
+      "in_stock": true
+    },
+    "Caramel Syrup": {
+      "in_stock": true
+    },
+    "Carlova Caramel Vodka": {
+      "in_stock": true
+    },
+    "Cherry Juice": {
+      "in_stock": true
+    },
+    "Cherry Soda": {
+      "in_stock": true
+    },
+    "Cherry Syrup": {
+      "in_stock": true
+    },
+    "Chocolate Syrup": {
+      "in_stock": true
+    },
+    "Chocolate Tequila": {
+      "in_stock": true
+    },
+    "Cinnamon": {
+      "in_stock": true
+    },
+    "Coca-Cola": {
+      "in_stock": true
+    },
+    "Cointreau": {
+      "in_stock": true
+    },
+    "Creamy Raspberry Liqueur": {
+      "in_stock": true
+    },
+    "Egg White": {
+      "in_stock": true
+    },
+    "Fresh Melon": {
+      "in_stock": true
+    },
+    "Fresh Strawberries": {
+      "in_stock": true
+    },
+    "Gordon's London Dry Gin": {
+      "in_stock": true
+    },
+    "Grant's Whisky": {
+      "in_stock": true
+    },
+    "Grapefruit Juice": {
+      "in_stock": true
+    },
+    "Green Apple Juice": {
+      "in_stock": true
+    },
+    "Gummy Bear Rum (homemade)": {
+      "in_stock": true
+    },
+    "Haig Whisky": {
+      "in_stock": true
+    },
+    "Haig or Grant's Whisky": {
+      "in_stock": true
+    },
+    "Hell Apple": {
+      "in_stock": true
+    },
+    "Hell Original": {
+      "in_stock": true
+    },
+    "Homemade Blend": {
+      "in_stock": true
+    },
+    "Honey": {
+      "in_stock": true
+    },
+    "Johnnie Walker Red": {
+      "in_stock": true
+    },
+    "Jägermeister": {
+      "in_stock": true
+    },
+    "Kiwi Liqueur": {
+      "in_stock": true
+    },
+    "Lemon": {
+      "in_stock": true
+    },
+    "Lemon Soda": {
+      "in_stock": true
+    },
+    "Limoncello": {
+      "in_stock": true
+    },
+    "Malibu": {
+      "in_stock": true
+    },
+    "Martini Extra Dry": {
+      "in_stock": true
+    },
+    "Mastic Liqueur": {
+      "in_stock": true
+    },
+    "Meloncello": {
+      "in_stock": true
+    },
+    "Milk": {
+      "in_stock": true
+    },
+    "Monster Regular": {
+      "in_stock": true
+    },
+    "Monster White": {
+      "in_stock": true
+    },
+    "Normal Soda": {
+      "in_stock": true
+    },
+    "Orange": {
+      "in_stock": true
+    },
+    "Orange Juice": {
+      "in_stock": true
+    },
+    "Orange Soda": {
+      "in_stock": true
+    },
+    "Ouzo": {
+      "in_stock": true
+    },
+    "Peach Juice": {
+      "in_stock": true
+    },
+    "Peanut Liqueur": {
+      "in_stock": true
+    },
+    "Pickle Juice": {
+      "in_stock": true
+    },
+    "Pineapple Juice": {
+      "in_stock": true
+    },
+    "Pomegranate Ginger Lime Mocktail": {
+      "in_stock": true
+    },
+    "Red Bull": {
+      "in_stock": true
+    },
+    "Red Bull or Hell": {
+      "in_stock": true
+    },
+    "Salt": {
+      "in_stock": true
+    },
+    "Salted Caramel Baileys": {
+      "in_stock": true
+    },
+    "Serkova Vodka": {
+      "in_stock": true
+    },
+    "Serkova Vodka or Tequila": {
+      "in_stock": true
+    },
+    "Soy Sauce": {
+      "in_stock": true
+    },
+    "Sprite": {
+      "in_stock": true
+    },
+    "Strawberry Juice": {
+      "in_stock": true
+    },
+    "Strawberry Tequila Liqueur": {
+      "in_stock": true
+    },
+    "Sugar": {
+      "in_stock": true
+    },
+    "Tabasco": {
+      "in_stock": true
+    },
+    "Tequila (any)": {
+      "in_stock": true
+    },
+    "Tomato Juice": {
+      "in_stock": true
+    },
+    "Tsipouro": {
+      "in_stock": true
+    },
+    "Viscerano Hibiscus Tequila": {
+      "in_stock": true
+    },
+    "Whisky (any)": {
+      "in_stock": true
+    },
+    "Wild Barrow Irish Gin": {
+      "in_stock": true
+    }
+  },
+  "dice_tables": {
+    "drinks": [
+      {
+        "num": 1,
+        "name": "Meloncello",
+        "ingredient": "Meloncello",
+        "note": "⚠️ avoid fizzy mixers"
+      },
+      {
+        "num": 2,
+        "name": "Peanut Liqueur",
+        "ingredient": "Peanut Liqueur"
+      },
+      {
+        "num": 3,
+        "name": "Martini Extra Dry",
+        "ingredient": "Martini Extra Dry"
+      },
+      {
+        "num": 4,
+        "name": "Ouzo",
+        "ingredient": "Ouzo"
+      },
+      {
+        "num": 5,
+        "name": "Tsipouro",
+        "ingredient": "Tsipouro"
+      },
+      {
+        "num": 6,
+        "name": "Jägermeister",
+        "ingredient": "Jägermeister"
+      },
+      {
+        "num": 7,
+        "name": "Creamy Liqueurs",
+        "sub_rolls": {
+          "die": "d6",
+          "1-3": "Creamy Raspberry Liqueur",
+          "4-6": "Salted Caramel Baileys",
+          "_warning": "⚠️ avoid fizzy mixers"
+        }
+      },
+      {
+        "num": 8,
+        "name": "Kiwi Liqueur",
+        "ingredient": "Kiwi Liqueur"
+      },
+      {
+        "num": 9,
+        "name": "Tequila",
+        "sub_rolls": {
+          "die": "d6",
+          "1-2": "Chocolate Tequila",
+          "3-4": "Viscerano Hibiscus Tequila",
+          "5-6": "Strawberry Tequila Liqueur"
+        }
+      },
+      {
+        "num": 10,
+        "name": "Gin",
+        "sub_rolls": {
+          "die": "d6",
+          "1-3": "Wild Barrow Irish Gin",
+          "4-6": "Gordon's London Dry Gin"
+        }
+      },
+      {
+        "num": 11,
+        "name": "Whisky",
+        "sub_rolls": {
+          "die": "d6",
+          "1-2": "Grant's Whisky",
+          "3-4": "Johnnie Walker Red",
+          "5-6": "Haig Whisky"
+        }
+      },
+      {
+        "num": 12,
+        "name": "Berry Gin 🍹",
+        "ingredient": "Homemade Blend"
+      },
+      {
+        "num": 13,
+        "name": "Vodka",
+        "sub_rolls": {
+          "die": "d6",
+          "1-3": "Carlova Caramel Vodka",
+          "4-6": "Serkova Vodka"
+        }
+      },
+      {
+        "num": 14,
+        "name": "Gummy Bear Rum 🍹",
+        "ingredient": "Homemade Blend"
+      },
+      {
+        "num": 15,
+        "name": "Amaretto Disaronno",
+        "ingredient": "Amaretto Disaronno"
+      },
+      {
+        "num": 16,
+        "name": "Cointreau",
+        "ingredient": "Cointreau"
+      },
+      {
+        "num": 17,
+        "name": "Rum",
+        "sub_rolls": {
+          "die": "d6",
+          "1-2": "Bacardi White Rum",
+          "3-4": "Captain Cook's Spiced Rum",
+          "5-6": "Malibu"
+        }
+      },
+      {
+        "num": 18,
+        "name": "Blue Curaçao",
+        "ingredient": "Blue Curaçao"
+      },
+      {
+        "num": 19,
+        "name": "Limoncello",
+        "ingredient": "Limoncello"
+      },
+      {
+        "num": 20,
+        "name": "Mastic Liqueur",
+        "ingredient": "Mastic Liqueur"
+      }
+    ],
+    "mixers": [
+      {
+        "num": 1,
+        "name": "No Mixer 💀",
+        "ingredient": null,
+        "flavor_text": "Straight up. God help you.",
+        "type": "none"
+      },
+      {
+        "num": 2,
+        "name": "Banana Juice",
+        "ingredient": "Banana Juice",
+        "type": "juice"
+      },
+      {
+        "num": 3,
+        "name": "Grapefruit Juice",
+        "ingredient": "Grapefruit Juice",
+        "type": "juice"
+      },
+      {
+        "num": 4,
+        "name": "Normal Soda",
+        "ingredient": "Normal Soda",
+        "type": "fizzy"
+      },
+      {
+        "num": 5,
+        "name": "Orange Soda",
+        "ingredient": "Orange Soda",
+        "type": "fizzy"
+      },
+      {
+        "num": 6,
+        "name": "Apple Juice",
+        "sub_rolls": {
+          "die": "d6",
+          "1-3": "Apple Juice",
+          "4-6": "Green Apple Juice"
+        },
+        "type": "juice"
+      },
+      {
+        "num": 7,
+        "name": "Monster",
+        "sub_rolls": {
+          "die": "d6",
+          "1-3": "Monster Regular",
+          "4-6": "Monster White"
+        },
+        "type": "fizzy"
+      },
+      {
+        "num": 8,
+        "name": "Cherry",
+        "sub_rolls": {
+          "die": "d6",
+          "1-3": "Cherry Soda",
+          "4-6": "Cherry Juice"
+        },
+        "type": "fizzy"
+      },
+      {
+        "num": 9,
+        "name": "Apple Orange Carrot",
+        "ingredient": "Apple Orange Carrot Juice",
+        "type": "juice"
+      },
+      {
+        "num": 10,
+        "name": "Coke",
+        "ingredient": "Coca-Cola",
+        "type": "fizzy"
+      },
+      {
+        "num": 11,
+        "name": "Pomegranate Ginger Lime",
+        "ingredient": "Pomegranate Ginger Lime Mocktail",
+        "type": "fizzy"
+      },
+      {
+        "num": 12,
+        "name": "Strawberry Juice",
+        "ingredient": "Strawberry Juice",
+        "type": "juice"
+      },
+      {
+        "num": 13,
+        "name": "Three Fruit Juice",
+        "ingredient": "Apple + Orange + Peach Juice",
+        "type": "juice"
+      },
+      {
+        "num": 14,
+        "name": "Sprite",
+        "ingredient": "Sprite",
+        "type": "fizzy"
+      },
+      {
+        "num": 15,
+        "name": "Hell Energy",
+        "sub_rolls": {
+          "die": "d6",
+          "1-3": "Hell Original",
+          "4-6": "Hell Apple"
+        },
+        "type": "fizzy"
+      },
+      {
+        "num": 16,
+        "name": "Peach Juice",
+        "ingredient": "Peach Juice",
+        "type": "juice"
+      },
+      {
+        "num": 17,
+        "name": "Red Bull",
+        "ingredient": "Red Bull",
+        "type": "fizzy"
+      },
+      {
+        "num": 18,
+        "name": "Orange Juice",
+        "ingredient": "Orange Juice",
+        "type": "juice"
+      },
+      {
+        "num": 19,
+        "name": "Lemon Soda",
+        "ingredient": "Lemon Soda",
+        "type": "fizzy"
+      },
+      {
+        "num": 20,
+        "name": "Pineapple Juice",
+        "ingredient": "Pineapple Juice",
+        "type": "juice"
+      }
+    ],
+    "wild": [
+      {
+        "num": 1,
+        "name": "Soy Sauce 🥢",
+        "ingredient": "A drop of soy sauce. Good luck.",
+        "type": "danger"
+      },
+      {
+        "num": 2,
+        "name": "Tabasco 🌶️",
+        "ingredient": "A dash of Tabasco — spice it up",
+        "type": "danger"
+      },
+      {
+        "num": 3,
+        "name": "Tomato Juice",
+        "ingredient": "Splash of tomato juice",
+        "type": "ingredient"
+      },
+      {
+        "num": 4,
+        "name": "Pickle Juice",
+        "ingredient": "A shot of pickle brine — Dirty style",
+        "type": "ingredient"
+      },
+      {
+        "num": 5,
+        "name": "Milk",
+        "ingredient": "A splash of milk — White Russian vibes",
+        "type": "ingredient"
+      },
+      {
+        "num": 6,
+        "name": "Roll another Drink 🎲",
+        "ingredient": "Re-roll the Drinks table — add it in!",
+        "type": "special",
+        "effect": "reroll_drinks"
+      },
+      {
+        "num": 7,
+        "name": "Egg White",
+        "ingredient": "Dry shake first, then wet shake with ice",
+        "type": "ingredient"
+      },
+      {
+        "num": 8,
+        "name": "Honey",
+        "ingredient": "A small drizzle of honey — dissolve well",
+        "type": "ingredient"
+      },
+      {
+        "num": 9,
+        "name": "Cinnamon",
+        "ingredient": "A pinch of cinnamon — stir or dust on top",
+        "type": "garnish"
+      },
+      {
+        "num": 10,
+        "name": "Roll another Mixer 🎲",
+        "ingredient": "Re-roll the Mixers table — add it in!",
+        "type": "special",
+        "effect": "reroll_mixers"
+      },
+      {
+        "num": 11,
+        "name": "Melon",
+        "ingredient": "Blend or muddle fresh melon into the drink",
+        "type": "ingredient"
+      },
+      {
+        "num": 12,
+        "name": "Chocolate",
+        "ingredient": "Chocolate syrup — drizzle in or rim the glass",
+        "type": "ingredient"
+      },
+      {
+        "num": 13,
+        "name": "Caramel Syrup",
+        "ingredient": "Caramel syrup — swirl in or drizzle on top",
+        "type": "ingredient"
+      },
+      {
+        "num": 14,
+        "name": "Roll ×2 Wild Magic 🎲🎲",
+        "ingredient": "Roll Wild Magic twice more — no chaining if you hit this again!",
+        "type": "special",
+        "effect": "wild_x2"
+      },
+      {
+        "num": 15,
+        "name": "Cherry Syrup",
+        "ingredient": "Cherry syrup — a splash goes a long way",
+        "type": "ingredient"
+      },
+      {
+        "num": 16,
+        "name": "Sugar",
+        "ingredient": "Sugar rim or dissolve a spoon into the drink",
+        "type": "garnish"
+      },
+      {
+        "num": 17,
+        "name": "Strawberries 🍓",
+        "ingredient": "Muddle, slice as garnish, or shake whole into drink",
+        "type": "ingredient"
+      },
+      {
+        "num": 18,
+        "name": "Salt 🧂",
+        "ingredient": "Salt rim or a pinch inside — brings out flavour",
+        "type": "garnish"
+      },
+      {
+        "num": 19,
+        "name": "Orange 🍊",
+        "ingredient": "Squeeze for juice, twist the peel, or both — your call",
+        "type": "garnish"
+      },
+      {
+        "num": 20,
+        "name": "Lemon 🍋",
+        "ingredient": "Squeeze for juice, twist the peel, or both — your call",
+        "type": "garnish"
+      }
+    ]
+  }
+}

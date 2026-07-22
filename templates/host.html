@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>Undine Bar — Orders</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<!-- Start Shift Overlay -->
+<div class="shift-overlay" id="shift-overlay">
+  <div class="inner">
+    <h2>UNDINE BAR</h2>
+    <p>Tap to unlock sound notifications and start your shift.</p>
+    <button class="btn btn-primary" style="max-width:260px;margin:0 auto;" onclick="startShift()">Start Shift 🍸</button>
+  </div>
+</div>
+
+<div class="host-header">
+  <h1>UNDINE BAR</h1>
+  <div class="pending-badge" id="pending-count">0 pending</div>
+</div>
+
+<div class="tabs">
+  <div class="tab active" data-tab="pending" onclick="switchTab('pending')">Pending</div>
+  <div class="tab" data-tab="done" onclick="switchTab('done')">Done</div>
+  <div class="tab" data-tab="stock" onclick="switchTab('stock')">Stock</div>
+  <div class="tab" data-tab="config" onclick="switchTab('config')">Config</div>
+</div>
+
+<!-- Pending -->
+<div class="tab-panel active" id="panel-pending">
+  <div id="pending-list">
+    <div class="empty-state">No orders yet — share the link and wait for them to roll in.</div>
+  </div>
+</div>
+
+<!-- Done -->
+<div class="tab-panel" id="panel-done">
+  <div id="done-list">
+    <div class="empty-state">Completed orders will appear here.</div>
+  </div>
+</div>
+
+<!-- Stock -->
+<div class="tab-panel" id="panel-stock">
+  <input type="text" class="stock-search" id="stock-search" placeholder="Search ingredients..." oninput="filterStock()">
+  <div class="stock-list" id="stock-list"></div>
+</div>
+
+<!-- Config -->
+<div class="tab-panel" id="panel-config">
+  <div class="config-section">
+    <h3>Export Current Menu</h3>
+    <p style="font-size:0.8rem;color:var(--text-muted);margin-bottom:10px;">Download the live config as JSON — edit it and re-import.</p>
+    <button class="btn btn-secondary" onclick="exportConfig()">Export menu_config.json</button>
+  </div>
+  <div class="config-section">
+    <h3>Import Menu</h3>
+    <p style="font-size:0.8rem;color:var(--text-muted);margin-bottom:10px;">Upload a .json file to replace the entire menu. Stock resets to whatever the file says.</p>
+    <div class="file-input-wrap">
+      <label class="file-label" for="config-file">Tap to choose a .json file</label>
+      <input type="file" id="config-file" accept=".json" onchange="importConfig(event)">
+    </div>
+    <div id="import-status" style="margin-top:10px;font-size:0.85rem;"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.7.5/socket.io.min.js"></script>
+<script src="/static/host.js"></script>
+</body>
+</html>

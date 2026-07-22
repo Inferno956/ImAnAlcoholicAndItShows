@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>Undine Bar</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<header class="app-header">
+  <h1>UNDINE BAR</h1>
+  <div class="subtitle">Tap. Order. Drink.</div>
+</header>
+
+<div class="container">
+
+  <!-- SCREEN: Role Picker -->
+  <div id="screen-role" class="screen active">
+    <div class="role-cards">
+      <div class="role-card" onclick="pickRole('customer')">
+        <div class="icon">🍹</div>
+        <div class="label">I'm a Customer</div>
+      </div>
+      <div class="role-card" onclick="pickRole('staff')">
+        <div class="icon">🍸</div>
+        <div class="label">I'm Staff</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SCREEN: Name Entry -->
+  <div id="screen-name" class="screen">
+    <div class="name-input-wrap">
+      <h2 class="text-center" style="margin-bottom:24px;">What's your name?</h2>
+      <input type="text" id="name-input" placeholder="Enter your name" maxlength="30" autocomplete="off">
+      <button class="btn btn-primary" onclick="submitName()">Let's go</button>
+    </div>
+  </div>
+
+  <!-- SCREEN: Mode Picker -->
+  <div id="screen-modes" class="screen">
+    <div class="greeting">Welcome back,</div>
+    <div class="welcome-name" id="welcome-name"></div>
+    <div class="mode-cards">
+      <div class="mode-card" onclick="pickMode('menu')">
+        <div class="mode-icon">📋</div>
+        <div class="mode-info">
+          <h3>Order from Menu</h3>
+          <p>Browse our cocktail menu and pick your drink</p>
+        </div>
+      </div>
+      <div class="mode-card" onclick="pickMode('custom')">
+        <div class="mode-icon">🧪</div>
+        <div class="mode-info">
+          <h3>Build Your Own</h3>
+          <p>Pick a spirit, mixers, and extras</p>
+        </div>
+      </div>
+      <div class="mode-card roll-mode" onclick="pickMode('roll')">
+        <div class="mode-icon">🎲</div>
+        <div class="mode-info">
+          <h3>Roll for Drink</h3>
+          <p>Let the dice decide — no take-backs!</p>
+        </div>
+      </div>
+    </div>
+    <div class="my-orders" id="my-orders-section" style="display:none;">
+      <h3>Your Orders</h3>
+      <div id="my-orders-list"></div>
+    </div>
+  </div>
+
+  <!-- SCREEN: Menu Categories -->
+  <div id="screen-categories" class="screen">
+    <button class="back-btn" onclick="goTo('screen-modes')">← Back</button>
+    <h2>Menu</h2>
+    <div class="category-grid" id="category-grid"></div>
+  </div>
+
+  <!-- SCREEN: Drinks in Category -->
+  <div id="screen-drinks" class="screen">
+    <button class="back-btn" onclick="goTo('screen-categories')">← Back</button>
+    <h2 id="category-title"></h2>
+    <div class="drink-list" id="drink-list"></div>
+  </div>
+
+  <!-- SCREEN: Build Your Own -->
+  <div id="screen-builder" class="screen">
+    <button class="back-btn" onclick="goTo('screen-modes')">← BACK</button>
+    <h2>Build Your Own</h2>
+
+    <div class="section-label"><h2 class="amber">SPIRITS</h2><div class="section-line"></div></div>
+    <div class="select-section">
+      <div class="select-list" id="spirit-select"></div>
+    </div>
+
+    <div class="section-label"><h2 class="blue">MIXERS</h2><div class="section-line"></div></div>
+    <div class="select-section">
+      <div class="select-list" id="mixer-select"></div>
+    </div>
+
+    <div class="section-label"><h2 class="green">EXTRAS</h2><div class="section-line"></div></div>
+    <div class="select-section">
+      <div class="select-list" id="extra-select"></div>
+    </div>
+
+    <div class="builder-section mt-16">
+      <h3>Note (optional)</h3>
+      <textarea class="note-input" id="custom-note" placeholder="e.g. light ice, extra lemon..."></textarea>
+    </div>
+
+    <button class="btn btn-primary" onclick="confirmCustom()">Review Order</button>
+  </div>
+
+  <!-- SCREEN: Confirm -->
+  <div id="screen-confirm" class="screen">
+    <button class="back-btn" id="confirm-back-btn" onclick="goBack()">← Back</button>
+    <h2>Confirm Order</h2>
+    <div class="confirm-summary" id="confirm-summary"></div>
+    <button class="btn btn-primary" onclick="sendOrder()">Send Order 🍹</button>
+  </div>
+
+  <!-- SCREEN: Roll for Drink -->
+  <div id="screen-roll" class="screen">
+    <button class="back-btn" id="roll-back-btn" onclick="cancelRoll()">← BACK</button>
+    <h2>Roll for Drink 🎲</h2>
+
+    <div id="roll-gate" class="roll-modal">
+      <p>Once you start rolling, you're locked in — no backing out, no cancelling the order. You'll get exactly <strong>one free reroll for the whole sequence</strong>, usable on any single roll you just made. Ready?</p>
+      <div class="gap-8">
+        <button class="btn btn-secondary btn-small" onclick="goTo('screen-modes')">Cancel</button>
+        <button class="btn btn-small" style="background:var(--pink);color:#fff;" onclick="startRoll()">I'M IN 🎲</button>
+      </div>
+    </div>
+
+    <div id="roll-progress" style="display:none;">
+      <div id="roll-log" class="rolled-log"></div>
+      <div id="roll-active-step"></div>
+
+      <div id="roll-final" style="display:none;" class="mt-16">
+        <div class="confirm-summary" id="roll-summary"></div>
+        <button class="btn btn-primary" onclick="sendRollOrder()">SEND ORDER 🍹</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SCREEN: Sent -->
+  <div id="screen-sent" class="screen">
+    <div class="text-center" style="padding:40px 0;">
+      <div style="font-size:4rem;margin-bottom:16px;">🍹</div>
+      <h2>Order Sent!</h2>
+      <p class="mt-12" style="color:var(--text-muted);">Your drink is being prepared.</p>
+      <button class="btn btn-primary mt-20" onclick="goTo('screen-modes')">Order Another</button>
+    </div>
+  </div>
+
+</div>
+
+<!-- Roll Result Modal (shared across all roll steps) -->
+<div class="modal-overlay" id="roll-modal-overlay">
+  <div class="modal-result" id="roll-modal-content"></div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.7.5/socket.io.min.js"></script>
+<script src="/static/guest.js"></script>
+</body>
+</html>
